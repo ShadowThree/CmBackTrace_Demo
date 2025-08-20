@@ -1,0 +1,10 @@
+*.lst
+*.dbgconf
+
+*.uvoptx
+*.uvguix.*
+
+JLinkLog.txt
+JLinkSettings.ini
+
+MDK-ARM/cmBackTrace_Demo/
